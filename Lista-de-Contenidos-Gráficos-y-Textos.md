@@ -8,5 +8,5 @@
 ## /home
 - [ ] :dart:  **Animación del Logo Intro** 512px gif, 512px mp4,ogg,mov
 - [ ] :dart:  **Animación del Logo para Header** 512px gif, 512px mp4,ogg,mov
-- [ ] :dart:  **Botón= \\//** 512px gif
+- [ ] :dart:  **Animación del Botón Next \\//** 512px gif
 -
